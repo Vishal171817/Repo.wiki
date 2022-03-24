@@ -1,0 +1,222 @@
+
+### [15-February-2022 - Day 1]
+* Onboarding Introduction Call
+
+### [16-February-2022 - Day 2]
+* Documents Submission
+
+### [17-February-2022 - Day 3]
+* Intro call with Reporting Manager
+
+### [18-February-2022 - Day 4]
+* Onboarding IT Call
+
+### [For the Weekend]
+* Finish the above 
+ 
+
+### [21-February-2022 - Day 5]
+* Setup Ubuntu
+* Discussion about the project.
+    
+### [22-February-2022 - Day 6]
+* Discussion about the project.
+
+### [23-February-2022 - Day 7]
+* Read
+    - On Python
+    - Variables, Lists, basic operators, String Formatting, Basic String, Loops, Conditions,Functions
+    
+    
+### [24-February-2022 - Day 8]
+* Introductory session on AWS AI Services
+  - AWS AI/ML Stack
+  - ML services, Amazon textract, Amazon translate, Amazon lex, SageMaker
+
+### [25-February-2022 - Day 9]
+* OCR using tesseract and OpenCV
+   -Extracting text from Image of an Aadhaar Card and Pan Card
+   -Save it in pdf, xml and html format
+   -languages that tesseract supports
+   -converting the languages of the Extracted Text.
+
+
+### [For the Weekend]
+* Finish the above 
+
+### [28-February-2022 - Day 10]
+* Read Basic Pre Requirement to Learn AWS
+  -Basics of Cloud Computing
+  -architecture of a computer
+  -client server computing
+  -Storage
+  -IP Address
+  -Firewalls
+  -Docker
+  -API
+
+* Discussion about the project
+  - How to process Multi Document Data
+  - E-kyc using AWS
+  - Ordering  the Document
+
+### [1-March-2022 - Day 11]
+* Git
+  - Learn Git
+        - [Quick Short Video](https://www.youtube.com/watch?v=HVsySz-h9r4)
+        - **Optional** [Detailed Video](https://www.youtube.com/watch?v=xuB1Id2Wxak)
+        - Git Reference: UnixNotes2Myself/src/unix_tools/git/commands/
+  - Push
+  - Pull
+  - clone
+  - add
+  - commit
+  - status
+  - commit -m " "
+  
+* Basic of Cloud Computing
+  - Virtualization
+  - IP Address
+  - Routers and Switches
+
+### [2-March-2022 - Day 12]
+* Introduction to cloud computing
+  - What is Cloud Computing
+  - Example Cloud computing Applications
+  - Cloud Computing Service Models (IaaS, PaaS, SaaS)
+  - Cloud Computing Deployment Models
+
+### [3-March-2022 - Day 13]
+* Exam Leave
+
+### [4-March-2022 - Day 14]
+* AWS Fundamentals
+  - Amazon Elastic Compute Cloud
+  - AWS Storage Services
+  - AWS Database
+  - Bucket
+
+### [For the Weekend]
+* Finish the above 
+
+### [7-March-2022 - Day 15]
+* Building AI enabled Intelligent Document Processing using AWS ML Services
+  - Solution Flow and Architecture
+  - Demonstration
+  - call For Action
+  - IAM Role
+  - EC2 AWS Elastic compute cloud
+
+### [8-March-2022 - Day 16]
+ * Setup AWS Free Tier
+  - Learn abut AWS Management console
+  - Bucket
+  - S3 Storage
+  - EC2 (Elastic Compute Cloud)
+  - Rewatch Building AI enabled Intelligent Document Processing
+      Url('https://in-resources.awscloud.com/vidyard-all-players/building-ai-enabled)
+    
+
+### [9-March-2022 - Day 17]
+ * Exam Half day leave
+ * Implementing Building AI enabled Intelligent Document Processing using AWS ML Services
+  - Amazon SageMaker
+  - Create Bucket in S3 and upload image
+  - Groud Truth 
+     - Labeling Jobs
+     - Labelling Datasets 
+     - Labelling Workforces
+     - SageMaker Studio
+
+
+
+### [10-March-2022 - Day 18]
+ * Exploring e-kyc documents and working model
+  - Adding MFA to AWS
+  - Testing aadhar, pan, passport documents in EC2 using trained model
+  - Exploring Postman using POST method
+  - RDP client (Remmina for Ubuntu)
+
+### [11-March-2022 - Day 19]
+ * EKYC Solution Code Walk throgh by Akash and Harpreet
+  - Infrastructure code
+  - Application code
+  - Configuration code
+  - Lamda stack, Lamda-Layer, Lamda Functions
+  - Api Gate way
+  
+### [For the Weekend]
+* Finish the above 
+
+
+### [14-March-2022 - Day 20]
+ * EKYC Solution Code Walk throgh by Akash and Harpreet
+  - Analysing EkycaadharRoiState code
+    - get_roi-image_angle
+    - get_roi-image_data
+    - lambda_function
+    - wrapper_roi_angle
+
+   
+### [15-March-2022 - Day 21]
+ * Sick Leave
+
+### [16-March-2022 - Day 22]
+ * EKYC Solution Code Walk throgh by Akash and Harpreet
+   - EKYC Image processing
+   - Ekyc card selection
+   - EkycaadharRoiState 
+
+### [17-March-2022 - Day 23]
+* EKYC Solution Code Walk throgh by Akash and Harpreet
+  - aadharRoiOCRState
+  - aadharOrgiRoiOcrState
+  - EkycaadharQRState
+  - EkycaadharSISState
+  - state_machine_stack
+
+### [18-March-2022 - Day 24]
+  - Installing Docker
+  - Create an DOcker File and Puching it Docker
+  - Create a simple Web APP and Containerizing it
+  - Pushing it to Docker Hub
+ 
+### [19-March-2022 - Day 25]
+* Pushing Docker image to AWS in EC2
+  - Installing AWS CLI
+  - Creating AWS ECR Repository
+  - Creating EC2 Cluster
+  - Creating Task Definition
+  - Running new Task
+ 
+### [20-March-2022 - Day 26]
+* Pushing Docker image to AWS in Fargate
+  - Creating fargate Cluster
+  - Creating Task Definition for Fargate
+  - Running new Task
+             
+### [21-March-2022 - Day 27]
+* Docker Documentation
+  - Documenting Install steps of Docker
+  - Create a Docker file and Build it
+  - Pushing Image to Aws and Installing AWSCLI
+  - Pushing it to ECR
+  - Deploying it to EC2
+  
+ 
+### [22-March-2022 - Day 28]
+  - Documentation Deploying it to Fargate
+  - Creating cluster, Task Definition
+  - Collecting Datset for Non ekyc Documents
+  - Collected data sets for Electricity bill Images
+
+### [23-March-2022 - Day 29]
+  - YOLO MODEL
+  - Python CV2
+  - Collectiong of Non ekyc Documents
+  - Loading image to cv2 and changing it RGB
+  - Resizing image and rotation of Image
+  - YOLO Model using COCO Dataset
+
+### [24-March-2022 - Day 30]
+ 
