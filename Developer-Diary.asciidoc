@@ -1,4 +1,7 @@
 
+# Description: Project Diary for Datalytics
+
+
 ### [15-February-2022 - Day 1]
 * Onboarding Introduction Call
 
@@ -213,10 +216,14 @@
 ### [23-March-2022 - Day 29]
   - YOLO MODEL
   - Python CV2
-  - Collectiong of Non ekyc Documents
+  - Collection of Non ekyc Documents
   - Loading image to cv2 and changing it RGB
   - Resizing image and rotation of Image
   - YOLO Model using COCO Dataset
 
 ### [24-March-2022 - Day 30]
+ - ekyc Id classification model
+ - convolution neural network
+ - image_preprocessing_and_classification_layer
+ - Collection of Non ekyc Documents (Water Bill)
  
