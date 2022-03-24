@@ -1,0 +1,1 @@
+AWS EKYC solution - Improve accuracy for the currently supported 4 doc types(Aadhar, PAN, VoterID, Passport).
