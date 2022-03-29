@@ -227,3 +227,18 @@
  - image_preprocessing_and_classification_layer
  - Collection of Non ekyc Documents (Water Bill)
  
+### [25-March-2022 - Day 31]
+ - Collection of Non ekyc Documents
+ - learning CNN Model
+ - CNN layer input,hidden and output layer and ther hper parametrs
+
+### [For the Weekend]
+* Finish the above 
+
+### [28-March-2022 - Day 32]
+* Implementing ekyc Id classification model using AWS Sagemaker in AWS Jupter Notebook
+ - Creating S3 Bucket
+ - storing train,test,validate images  in S3 bucket
+ - preparing datasets in lst, .re cormat
+ - trainig hperparameter for CNN
+ - Sagemaker Training job
