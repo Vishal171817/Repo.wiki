@@ -402,3 +402,10 @@
   - Running each 666 reords individually using saved model
   - Storing the Filename,DOCTYPE, Preicted Doctype, Accuracy in CSV
   - Calculating Accuracy for 666 Records
+
+### [26-April-2022 - Day 53]
+* Ekyc Roi image using YOLO Model
+ - Analysing Step for Creating YOLO model for DL ID
+
+* Doc2Vec 2nd approach DBOW model
+ - accuracy for 666 test dataset is 82%
