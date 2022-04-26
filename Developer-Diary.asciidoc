@@ -1,5 +1,5 @@
 
-# Description: Project Diary for Datalytics
+# Description: Project Diary 
 
 
 ### [15-February-2022 - Day 1]
@@ -226,11 +226,12 @@
  - convolution neural network
  - image_preprocessing_and_classification_layer
  - Collection of Non ekyc Documents (Water Bill)
- 
+
 ### [25-March-2022 - Day 31]
  - Collection of Non ekyc Documents
  - learning CNN Model
  - CNN layer input,hidden and output layer and ther hper parametrs
+
 
 ### [For the Weekend]
 * Finish the above 
@@ -242,3 +243,162 @@
  - preparing datasets in lst, .re cormat
  - trainig hperparameter for CNN
  - Sagemaker Training job
+
+### [29-March-2022 - Day 33]
+ * Mid Review Presentation
+
+
+### [30-March-2022 - Day 34]
+ * Mid Review Presentation
+
+### [31-March-2022 - Day 35]
+ *  DoctoVector
+ - Analysing the program to increse the accuracy
+ - Cleaning the data which are wrongly Tagged
+
+### [01-April-2022 - Day 36]
+ * Amazon Elastic Kubernetes Service (Amazon EKS)
+  - Creating VPC
+  - Creating Nodes
+  - creating Security Inbond rules
+
+
+
+### [For the Weekend]
+* Finish the above
+
+
+### [04-April-2022 - Day 37]
+* DoctoVector working on to increase accuracy
+ - Retagging dataset 
+ - preprocessing the dataset
+ - training with different hyperparameters
+
+
+### [05-April-2022 - Day 38]
+* DoctoVector working on to increase accuracy
+ - Reached accuracy of 96%
+ - preprocessing the data
+ - Testing new dataset with the trained model
+
+
+### [06-April-2022 - Day 39]
+* DoctoVector working on to Testing data
+ - Creating a new dataset in csv
+ - Testing new dataset with the trained model
+ - Reached the accuracy of 97 percent
+
+### [07-April-2022 - Day 40]
+* Amazon Elastic Kubernetes Service (Amazon EKS) using CLI
+ - Pushing Docker Image to Amazon Elastic Container Registry (Amazon ECR)
+ - Creating virtual private cloud (VPC) subnets
+ - Creating Cluster and Node Groups
+ - Checking is the service working
+
+
+### [08-April-2022 - Day 41]
+*  Amazon Elastic Kubernetes Service (Amazon EKS) using CLI
+ - create Nodes
+ - Editing Security inbond Rules
+ - Checking Service working Fine
+
+* Implementing ekyc Id classification model using AWS Sagemaker in AWS Jupter Notebook
+ - Creating S3 Bucket
+ - storing train,test,validate images  in S3 bucket
+ - preparing datasets in lst, .re cormat
+ - trainig hperparameter for CNN
+ - Sagemaker Training job
+
+
+
+### [For the Weekend]
+* Finish the above
+
+
+
+### [11-April-2022 - Day 42]
+* Doc to Vector testing for separate csv file
+ - creating the validation code for testing single csv file using saved model
+ - Validating for Single ID models
+
+
+### [12-April-2022 - Day 43]
+* Doc to Vector testing for single Document
+ - tesing the DBOW , DM and Concatenate Doc2Vec Model for Single dataset
+ - calculating accuracy and Prediction of Validation data
+
+
+### [13-April-2022 - Day 44]
+* Doc to vector prediction
+ - creating logicRegression model object
+ - predicting using created object
+
+* Implementing ekyc Id classification model using AWS Sagemaker in AWS Jupter Notebook
+ - Creating S3 Bucket
+ - storing train,test,validate images  in S3 bucket
+ - preparing datasets in lst, .re cormat
+ - trainig hyperparameter for CNN
+ - Sagemaker Training job
+
+
+
+### [14-April-2022 - Day 45]
+* Doc to vector 
+ - Training Adhar,Pan Models
+ - Using Flask expose the model as REST API
+
+
+### [15-April-2022 - Day 45]
+* Good Friday
+
+
+### [For the Weekend]
+* Finish the above
+
+
+
+### [18-April-2022 - Day 46]
+* Doc to vector prediction
+ - creating Doc2Vec and logicRegression model object for Aadhar and Pan Model
+ - Validating using created object
+ - Using Flask expose the model as REST API
+
+
+### [19-April-2022 - Day 48]
+* Doc to Vector 
+ - Validating for AAdhar and pan Model for saved DBOW and DM Model
+ - Trying to Debug the DM Model for prediction
+
+
+### [20-April-2022 - Day 49]
+* Implementing ekyc Id classification model using AWS Sagemaker in AWS Jupter Notebook
+  - CNN model ID Classification
+  - Creating Training Job
+  - Creating Model
+  - Creating Endpoint
+  - Prediction Using Endpoint
+  - Accuracy 40%
+
+
+### [21-April-2022 - Day 50]
+* Doc2Vec DM and Concatenating Model
+ - prediction of test dataset using DM and Concatenate DOC2VEC  Model
+ - creating a validation python code to read csv or txt file for prediction 
+
+
+
+### [22-April-2022 - Day 51]
+* Discussion on Model retraining queries with AWS team
+  - Minimum Number of Dataset required for training the Model
+  - Training the black and white Images
+  - Spliting the 2 images in a page to one using contours
+* Doc2Vec DBOW Model testing for 666 dataset 
+
+### [For the Weekend]
+* Finish the above
+
+### [25-April-2022 - Day 52]
+* Doc2Vec DBOW Model testing for 666 dataset 
+  - Running each 666 reords individually using saved model
+  - Storing the Filename,DOCTYPE, Preicted Doctype, Accuracy in CSV
+  - Calculating Accuracy for 666 Records
