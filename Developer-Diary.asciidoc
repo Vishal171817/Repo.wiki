@@ -409,3 +409,13 @@
 
 * Doc2Vec 2nd approach DBOW model
  - accuracy for 666 test dataset is 82%
+
+### [27-April-2022 - Day 54]
+* Leave (College Project Review Presentation)
+
+### [28-April-2022 - Day 55]
+* ROI Model for Dl Id
+ - Creating labelling job using sagemaker Ground truth
+ - Creating labelling workforces using sagemaker Ground truth
+ - Validating dl,pan,aadhar,passport,voterid images channels
+ - Idetified the instance type to used for AMI using EC2 Instance g4dn.xlarge
