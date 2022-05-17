@@ -419,3 +419,95 @@
  - Creating labelling workforces using sagemaker Ground truth
  - Validating dl,pan,aadhar,passport,voterid images channels
  - Idetified the instance type to used for AMI using EC2 Instance g4dn.xlarge
+
+### [29-April-2022 - Day 56]
+* kyc Roi image using YOLO Model
+  - Analysing Step for Creating YOLO model for DL ID
+  - creating pre-required files for training Models
+  - sorting images  with has front and back side of cards
+
+### [For the Weekend]
+* Finish the above
+
+
+
+### [02-May-2022 - Day 57]
+* ROI Model for Dl Id
+ - Creating EC2 AMI(Amazon Machine Image)instance with GPU Instance g4dn.xlarge
+ - cloning Darknet
+ - Blocker not able to run darknet code
+ - Network Error
+
+### [03-May-2022 - Day 57]
+* holiday Ramzan EID
+
+### [04-May-2022 - Day 58]
+* ROI Model for Dl Id (Blocker Debuged)
+ - Blocker debuged by updating CUDA Vesion
+ - Creating a python file to change makefile to required file format that ius accepted by YOLO V4
+ - creating custom files with 5 folders includes trained weights, train and test images, classes
+ - Succesfully the ROI model dl was build
+ - Generated the weight files
+
+### [05-May-2022 - Day 59]
+* Creating  for Dl Id Document
+ - Documenting the steps required for Buiding Model
+ - puching files into github  for building model
+
+### [06-May-2022 - Day 60]
+* Collecting DL images to increase the accuracy of ROI model
+ - Collected around 25 images of DL ID
+
+
+### [For the Weekend]
+* Finish the above
+
+
+
+### [09-May-2022 - Day 61]
+* College 1st internals Leave
+
+### [10-May-2022 - Day 62]
+* Collection of Non-Ekyc Documents 
+ - electricity Bill -45
+ - water bill - 15
+ - DL document - 60
+
+### [11-May-2022 - Day 63]
+* College 1st internals Leave
+
+### [12-May-2022 - Day 64]
+* Sorting/ Prepareing Dataset from SBI Apllication Form
+ - spliting training records of 6484
+ - spliting testing records of 1248
+ - creating csv file with AOFpg1-9 application forms, AOFTrackingSheet, Declaration,Supplementary,Others forms
+ - Createing a python code to sort all the differnt files, and add to to partcular folder and create csv and finally Merge it
+
+### [13-May-2022 - Day 65]
+* AI Tech-Talk Series - Session 16 - By Prathyusha Akundi (Zoom details will be shared shortly)
+   Topic: IncrementalLearning for a flexible CAD system design
+* Training the SBI application form dataset with doc2vec model
+ - Training Dataset -6484 and testing datsset 1248
+ - Split ratio 70% training and 30% testing
+ - Training Accuracy 97%
+ - Testing Accuracy 95%
+
+### [For the Weekend]
+* Finish the above
+
+
+### [16-May-2022 - Day 66]
+* ReTraining Sbi Apllication Form records 
+  - spliting training dataset into 90% and 10 % test data
+  - training accuracy - 94%
+  - testing accuracy - 93.5%
+* Usefull and not usefull transaction data training Doc2vec Model
+  - Training Accuracy - 87%
+  - Testing Accuracy - 86.6%
+
+### [17-May-2022 - Day 67]
+* Usefull and not usefull transaction data training Doc2vec Model 
+  - training Model with 1000 usefull and 1000 not usefull data
+  - Training Accuracy - 91%
+  - Testing Accuracy - 84%
+
