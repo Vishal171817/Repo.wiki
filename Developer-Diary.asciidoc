@@ -511,7 +511,7 @@
   - Training Accuracy - 91%
   - Testing Accuracy - 84%
 
-### [18May-2022 - Day 68]
+### [18-May-2022 - Day 68]
 * profitandloss, balancesheet dataset training with  Doc2vec Model
   - training csv consists of 1300 records( 800 balancesheet, 500 profitandloss)
   - validation csv consists of 139 records( 76 balancesheet, 63 profitandloss)
