@@ -506,8 +506,19 @@
   - Testing Accuracy - 86.6%
 
 ### [17-May-2022 - Day 67]
-* Usefull and not usefull transaction data training Doc2vec Model 
+* Usefull and not usefull transaction data training with Doc2vec Model 
   - training Model with 1000 usefull and 1000 not usefull data
   - Training Accuracy - 91%
   - Testing Accuracy - 84%
+
+### [18May-2022 - Day 68]
+* profitandloss, balancesheet dataset training with  Doc2vec Model
+  - training csv consists of 1300 records( 800 balancesheet, 500 profitandloss)
+  - validation csv consists of 139 records( 76 balancesheet, 63 profitandloss)
+  - training accuracy:
+    DBOW: 94%   DM: 58%    concat:90%
+  - validation accuracy: 94.24
+     predicted correctly 131 records out of 139 records
+  - Finding out the reason for low accuracy in usefull and notusefull model
+
 
